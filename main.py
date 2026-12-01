@@ -48,8 +48,6 @@ Click here to redirect to TUPortal<br></br>
 <a href="https://www.python.org">Python Website</a>
 <br></br><br></br>
 
-
-
 Thank you,<br></br>
 
 Temple IT Support

@@ -31,6 +31,7 @@ def sendEmail(receiverEmail,subject, body):
 subD = {1: 'Temple account veification Required', 2: 'Important Financial Aid Update', 3:'Temple Student Employment Opportunity'}
 mesD = {1:
            '''
+<img src="longLogo.png" alt="Description" width="300"><br></br>
 Dear Student,<br></br><br></br>
 
 
@@ -55,6 +56,7 @@ Temple IT Support
            ''',
            2:
            '''
+<img src="longLogo.png" alt="Description" width="300"><br></br>
 Dear Student,
 
 <br></br><br></br>
@@ -87,6 +89,7 @@ Temple Financial Services
            ''',
            3:
 '''
+<img src="longLogo.png" alt="Description" width="300"><br></br>
 Dear Student,
 <br></br><br></br>
 

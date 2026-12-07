@@ -31,7 +31,7 @@ def sendEmail(receiverEmail,subject, body):
 subD = {1: 'Temple account veification Required', 2: 'Important Financial Aid Update', 3:'Temple Student Employment Opportunity'}
 mesD = {1:
            '''
-<img src="longLogo.png" alt="Description" width="300"><br></br>
+
 Dear Student,<br></br><br></br>
 
 
@@ -43,9 +43,6 @@ Our records indicate unusual activity on your Temple account.
 Please verify your account within 24 hours to avoid interruption of services.
 <br></br><br></br>
 
-
-Click here to redirect to TUPortal<br></br>
-
 <a href="https://owlsecure-a-phishing-awareness-simulator.onrender.com/">Click here</a> to access TUportal
 <br></br><br></br>
 
@@ -56,7 +53,7 @@ Temple IT Support
            ''',
            2:
            '''
-<img src="longLogo.png" alt="Description" width="300"><br></br>
+
 Dear Student,
 
 <br></br><br></br>
@@ -76,8 +73,6 @@ This matter requires prompt attention.
 <br></br>
 <br></br>
 
-Click here to redirect to TUPortal
-<br></br>
 <a href="https://owlsecure-a-phishing-awareness-simulator.onrender.com/">Click Here!</a>
 
 <br></br>
@@ -89,7 +84,7 @@ Temple Financial Services
            ''',
            3:
 '''
-<img src="longLogo.png" alt="Description" width="300"><br></br>
+
 Dear Student,
 <br></br><br></br>
 
@@ -102,7 +97,6 @@ This position offers competitive pay and flexible hours that can be scheduled ar
 To secure your spot, please complete the required information form within 24 hours.
 <br></br><br></br>
 
-Click here to redirect to TUPortal<br></br>
 <a href="https://owlsecure-a-phishing-awareness-simulator.onrender.com/">Click Here!</a>
 <br></br><br></br>
 

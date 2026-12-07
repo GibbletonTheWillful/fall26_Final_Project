@@ -46,7 +46,7 @@ Please verify your account within 24 hours to avoid interruption of services.
 
 Click here to redirect to TUPortal<br></br>
 
-<a href="https://www.python.org">Python Website</a>
+<a href="https://owlsecure-a-phishing-awareness-simulator.onrender.com/">Click here</a> to access TUportal
 <br></br><br></br>
 
 Thank you,<br></br>
@@ -78,7 +78,7 @@ This matter requires prompt attention.
 
 Click here to redirect to TUPortal
 <br></br>
-<a href="https://www.python.org">Python Website</a>
+<a href="https://owlsecure-a-phishing-awareness-simulator.onrender.com/">Click Here!</a>
 
 <br></br>
 <br></br>
@@ -103,7 +103,7 @@ To secure your spot, please complete the required information form within 24 hou
 <br></br><br></br>
 
 Click here to redirect to TUPortal<br></br>
-<a href="https://www.python.org">Python Website</a>
+<a href="https://owlsecure-a-phishing-awareness-simulator.onrender.com/">Click Here!</a>
 <br></br><br></br>
 
 
